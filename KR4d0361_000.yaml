@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0361/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部四
+  hash: sha256:feea65c2c5f7b24c3923896ddfefeaca5f2adb12a64602844adb735e91a1782a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0361_WYG_000-1a, image: WYG1183/WYG1183-0253a.png}
+body:
+  text: 提要字溪集十一卷别集類三宋臣等謹案字溪集十一卷附録一卷宋陽枋撰枋字宗驥初名昌朝巴川人居字溪小龍潭之上因以自號端平元年冠鄉選淳祐四年以蜀難免入對賜同進士出身閫帥交辟於昌州監酒稅於大寧為理椽於紹慶為學官晚以子炎卯貴加朝奉大夫致仕年八十一卒其行履不見於史傳惟文淵閣書目載有陽字溪集之名而不著卷數黃虞稷千頃堂書目則稱其集為十二卷久無傳本今檢勘永樂大典所載裒而集之附以其子所作年譜行狀仍析為十二卷適符原目之數雖已經斷裂未必無所殘闕然所佚似亦無多矣枋嘗從朱子門人度正㬊淵游故集中與人往復書簡大都講學之語所言皆明白篤實不涉元虛其易象圖說一篇多參以卦氣納甲之法乃不盡與朱子本義合案李性傳朱子語録序稱諸書答問之際多所異同而易為甚㬊淵所録一編與本義異者十之三四枋殆述㬊淵之所授故持論不同歟又有與稅與權論啓䝉小傳一篇乃暮年所作尤見其孶孶力學至老不衰於紫陽學𣲖之中猶不離其宗者云乾隆四十六年九月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:a95e7c7cf77c6bb390780d3d1f29223f52ee6c3cdc1abeac3a2b80c34403dbb3
+metadata:
+  title: 字溪集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:05:59.440801'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4d0361/KR4d0361_000.txt
+hash: sha256:642c44f0266b97dd0be0c0e5c05c7c77922a8691cd08bb462fd6e6535afa50bd
